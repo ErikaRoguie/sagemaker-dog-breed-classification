@@ -1,0 +1,9 @@
+dogImages/
+data/
+model/
+*.zip
+*.pth
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
